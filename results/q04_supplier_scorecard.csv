@@ -1,0 +1,7 @@
+supplier,jumlah_po,lead_time_aktual,lead_time_janji,tepat_waktu_pct,reject_pct,skor_kualitas,indeks_harga
+CV Tani Sumenep,12,3.67,4.0,75.0,3.21,87.8,1.073
+UD Madura Rempah,33,5.85,6.0,66.7,6.2,82.5,0.983
+Toko Rempah Surabaya,5,2.4,2.0,60.0,3.02,88.7,1.157
+Tani Makmur Bangkalan,86,6.08,6.0,59.3,8.01,78.8,0.979
+UD Sampang Jaya,40,4.42,4.0,55.0,3.79,84.8,0.991
+Koperasi Pamekasan,6,2.33,2.0,50.0,1.26,92.6,1.173

@@ -1,0 +1,5 @@
+tabel,pemeriksaan,jumlah
+purchase_orders,baris duplikat (id sama),6
+purchase_orders,skor_kualitas kosong,5
+purchase_orders,tgl_terima < tgl_pesan,0
+purchase_orders,qty_diterima > qty_pesan,0
