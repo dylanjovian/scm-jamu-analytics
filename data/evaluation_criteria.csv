@@ -1,0 +1,5 @@
+id,nama_kriteria,tipe,bobot
+1,harga,cost,0.3
+2,kualitas,benefit,0.35
+3,lead_time,cost,0.15
+4,ketepatan_kirim,benefit,0.2
